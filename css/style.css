@@ -1,0 +1,11 @@
+td.description {
+    max-width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+tr:hover td.description {
+    white-space: normal;
+    overflow: visible;
+}
